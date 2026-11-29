@@ -1,10 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "notes": [
-    "下载安装后可以直接打开，不再跳转 Google Play",
-    "金句收藏里点单词，读音能正常播放",
-    "BIPA 6 全部 40 课重新审校"
+    "修复：新安装后排位积分比小程序少（课程得分没算进去）",
+    "学习库里的课程进度会自动同步"
   ],
   "apk": "https://github.com/AlanZChina/bahasa-download/releases/latest/download/Bahasa.apk"
 }
