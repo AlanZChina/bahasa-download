@@ -1,9 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "notes": [
-    "修复：新安装后排位积分比小程序少（课程得分没算进去）",
-    "学习库里的课程进度会自动同步"
+    "新增艾孚语言学校合作课程：输入学员号绑定，就能学《生存印尼语》",
+    "年卡会员卡翻面可以看合作餐厅折扣",
+    "修复：查词时清空输入框的问题"
   ],
   "apk": "https://github.com/AlanZChina/bahasa-download/releases/latest/download/Bahasa.apk"
 }
