@@ -1,10 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "1.10",
   "notes": [
-    "新增艾孚语言学校合作课程：输入学员号绑定，就能学《生存印尼语》",
-    "年卡会员卡翻面可以看合作餐厅折扣",
-    "修复：查词时清空输入框的问题"
+    "学员没开通课程时不再提示「学习时间到了」",
+    "折叠屏、平板上，单词包学习页的按钮不再被挤出屏幕",
+    "安装包变小，图片和读音用到时再下载"
   ],
   "apk": "https://github.com/AlanZChina/bahasa-download/releases/latest/download/Bahasa.apk"
 }
