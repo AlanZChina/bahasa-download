@@ -1,10 +1,10 @@
 {
-  "versionCode": 11,
-  "versionName": "1.10",
+  "versionCode": 12,
+  "versionName": "1.11",
   "notes": [
-    "学员没开通课程时不再提示「学习时间到了」",
-    "折叠屏、平板上，单词包学习页的按钮不再被挤出屏幕",
-    "安装包变小，图片和读音用到时再下载"
+    "首页「今日学习」过了零点重新计数",
+    "阅读时点对话框只收起单词卡，不再重读",
+    "单词本多选时标出已加标签的单词"
   ],
   "apk": "https://github.com/AlanZChina/bahasa-download/releases/latest/download/Bahasa.apk"
 }
