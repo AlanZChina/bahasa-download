@@ -1,10 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
+  "versionCode": 13,
+  "versionName": "1.12",
   "notes": [
-    "首页「今日学习」过了零点重新计数",
-    "阅读时点对话框只收起单词卡，不再重读",
-    "单词本多选时标出已加标签的单词"
+    "新增 2026 年度报告：一页一页回顾你这一年",
+    "小熊猫陪你看，还能保存分享图"
   ],
   "apk": "https://github.com/AlanZChina/bahasa-download/releases/latest/download/Bahasa.apk"
 }
