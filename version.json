@@ -1,9 +1,10 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
+  "versionCode": 14,
+  "versionName": "1.13",
   "notes": [
-    "新增 2026 年度报告：一页一页回顾你这一年",
-    "小熊猫陪你看，还能保存分享图"
+    "新增口语化练习 18 节",
+    "你的 2026 年度学习报告",
+    "BIPA 课程新增复习功能"
   ],
   "apk": "https://github.com/AlanZChina/bahasa-download/releases/latest/download/Bahasa.apk"
 }
