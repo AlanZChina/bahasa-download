@@ -1,10 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
+  "versionCode": 15,
+  "versionName": "1.14",
   "notes": [
-    "新增口语化练习 18 节",
-    "你的 2026 年度学习报告",
-    "BIPA 课程新增复习功能"
+    "联系客服改为在 App 里直接留言，回复同时发到你的注册邮箱",
+    "单词包、卡包读音加载更稳"
   ],
   "apk": "https://github.com/AlanZChina/bahasa-download/releases/latest/download/Bahasa.apk"
 }
