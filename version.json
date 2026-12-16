@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "1.15",
+  "versionCode": 17,
+  "versionName": "1.16",
   "notes": [
     "联系客服全新界面：客服小八，可以发图片，发出马上有回复",
-    "回复同时发到你的注册邮箱"
+    "修复部分手机打字时输入框跑到屏幕顶上"
   ],
   "apk": "https://github.com/AlanZChina/bahasa-download/releases/latest/download/Bahasa.apk"
 }
